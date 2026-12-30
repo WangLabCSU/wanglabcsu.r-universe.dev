@@ -26,5 +26,10 @@
     {
         "package": "PERCEPTIONx",
         "url": "https://github.com/WangLabCSU/PERCEPTIONx"
+    },
+    {
+        "package": "padjust",
+        "url": "https://github.com/WangLabCSU/padjust",
+        "subdir": "r"
     }
 ]
